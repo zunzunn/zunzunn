@@ -1,30 +1,26 @@
-<h1 align="center">shourya</h1>
-<p align="center">Frontend or full-stack engineer</p>
+<p align="center"><img src="./assets/forest-route.svg" alt="A pixel adventurer explores an animated forest route. Welcome to zunzunn's GitHub." width="100%" /></p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/galaxy?username=zunzunn&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F87027072%3Fu%3D7eb58441218d2f5806c530af2f39f3f8a7bb6893%26v%3D4" alt="zunzunn galaxy visual" />
-</p>
+<h1 align="center">hey, i'm zunzunn 👋</h1>
 
-<p align="center"><b>33</b> public repositories, <b>0</b> stars, <b>1,601</b> contributions in the last year, a longest streak of <b>57</b> days and <b>8</b> followers.</p>
+<p align="center"><strong>Builder of useful tools, playful worlds, and the occasional side quest.</strong></p>
 
-## Brightest stars
+<p align="center">I work across frontend and full-stack development. Lately, I've been making tools that help people create, find, and share their work.</p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=zunzunn&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F87027072%3Fu%3D7eb58441218d2f5806c530af2f39f3f8a7bb6893%26v%3D4" alt="zunzunn projects visual" />
-</p>
+<p align="center"><code>🌲 exploring</code> &nbsp; <code>🛠️ building</code> &nbsp; <code>✨ always learning</code></p>
 
-## Elements
+## 🗺️ Quest log
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=zunzunn&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F87027072%3Fu%3D7eb58441218d2f5806c530af2f39f3f8a7bb6893%26v%3D4" alt="zunzunn stack visual" />
-</p>
+| Quest | What it does | Built with |
+| :--- | :--- | :--- |
+| [**RBXForge**](https://github.com/zunzunn/RBXForge) | An AI development environment that builds and edits live Roblox Studio projects. | Python, Luau |
+| [**RepoScout**](https://github.com/zunzunn/reposcout-) | Finds a local repository from its GitHub URL, even when the folder has a different name. | Python |
+| [**envlock**](https://github.com/zunzunn/envlock) | Shares and validates the environment variables a project needs without exposing their values. | Python |
+| [**relay**](https://github.com/zunzunn/relay) | Lets teammates watch a live terminal, chat, add markers, and request commands for approval. | Go |
 
-## Transmission
+## 🎒 Inventory
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=zunzunn&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F87027072%3Fu%3D7eb58441218d2f5806c530af2f39f3f8a7bb6893%26v%3D4" alt="zunzunn social visual" />
-</p>
+`Python` · `Go` · `Luau` · `Frontend` · `Full-stack` · `CLI tools` · `Developer experience`
 
-<p align="center"><a href="https://github.com/zunzunn">GitHub</a></p>
+<p align="center"><a href="https://github.com/zunzunn?tab=repositories">Browse all repositories →</a></p>
 
-<p align="center"><sub>shourya ·
+<p align="center"><sub>Thanks for stopping by the forest. The next quest is already in progress. 🌱</sub></p>

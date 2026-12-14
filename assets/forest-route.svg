@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+  <title id="title">Welcome to zunzunn's forest route</title>
+  <desc id="desc">A pixel adventurer with a backpack stands on a winding forest path. Clouds drift and fireflies glow.</desc>
+  <style>
+    * { shape-rendering: crispEdges; }
+    .cloud-a { animation: drift 18s ease-in-out infinite alternate; }
+    .cloud-b { animation: drift 24s ease-in-out infinite alternate-reverse; }
+    .hero { animation: bob 1.5s steps(2,end) infinite; }
+    .critter { animation: bob 2s steps(2,end) infinite alternate; }
+    .firefly { animation: glow 2.3s ease-in-out infinite alternate; }
+    .firefly.two { animation-delay: .8s; }
+    .firefly.three { animation-delay: 1.5s; }
+    .arrow { animation: hop 1s steps(2,end) infinite; }
+    @keyframes drift { from { transform: translateX(-18px); } to { transform: translateX(22px); } }
+    @keyframes bob { 50% { transform: translateY(-4px); } }
+    @keyframes glow { from { opacity: .18; } to { opacity: 1; } }
+    @keyframes hop { 50% { transform: translateY(5px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="960" height="320" fill="#d7f0d1"/>
+  <rect y="0" width="960" height="118" fill="#b9e1c7"/>
+  <rect y="118" width="960" height="202" fill="#6fae7b"/>
+  <path d="M0 135h90v-18h70v15h98v-28h90v19h120v-17h126v17h111v-24h96v23h94v-17h75v44H0Z" fill="#87be89"/>
+  <g class="cloud-a" fill="#f8f5dc"><path d="M100 55h16V39h18V27h52v13h21v16h24v15H100Z"/><path d="M690 45h18V30h34V18h46v14h30v13h18v15H690Z"/></g>
+  <g class="cloud-b" fill="#e7f3d5"><path d="M327 87h18V73h24V59h41v14h25v14h17v14H327Z"/></g>
+  <g fill="#356d56"><path d="M0 170h25v-29h21v-28h20V85h24v27h21v28h23v30h24v97H0Z"/><path d="M757 173h27v-35h21v-29h23V80h24v29h23v30h24v34h31v96H757Z"/><path d="M166 176h24v-27h18v-23h18v-24h20v24h17v23h20v27h19v52H166Z"/><path d="M615 173h20v-24h20v-22h19v-24h18v24h19v22h22v24h24v50H615Z"/></g>
+  <g fill="#244f46"><rect x="53" y="164" width="17" height="91"/><rect x="225" y="168" width="14" height="75"/><rect x="674" y="166" width="15" height="77"/><rect x="840" y="164" width="18" height="91"/></g>
+  <path d="M0 234h960v86H0Z" fill="#4c8d68"/>
+  <path d="M352 320v-24h31v-20h33v-26h99v26h38v20h33v24Z" fill="#d4bb82"/>
+  <path d="M378 320v-18h27v-18h28v-25h62v25h31v18h29v18Z" fill="#e5cc91"/>
+  <g fill="#2e6b55"><rect x="18" y="243" width="90" height="11"/><rect x="110" y="268" width="116" height="10"/><rect x="710" y="244" width="97" height="10"/><rect x="798" y="276" width="116" height="9"/></g>
+  <g fill="#e9d67e"><rect x="136" y="249" width="8" height="8"/><rect x="151" y="256" width="7" height="7"/><rect x="761" y="266" width="8" height="8"/><rect x="777" y="259" width="7" height="7"/></g>
+  <g class="critter"><rect x="281" y="243" width="32" height="22" fill="#efc47c"/><rect x="286" y="232" width="8" height="14" fill="#efc47c"/><rect x="304" y="232" width="8" height="14" fill="#efc47c"/><rect x="305" y="249" width="4" height="4" fill="#244f46"/><rect x="276" y="257" width="8" height="7" fill="#efc47c"/><rect x="285" y="264" width="9" height="5" fill="#bc8d61"/><rect x="304" y="264" width="9" height="5" fill="#bc8d61"/></g>
+  <g class="critter"><rect x="633" y="254" width="28" height="18" fill="#c6e3a0"/><rect x="640" y="245" width="15" height="12" fill="#c6e3a0"/><rect x="646" y="242" width="6" height="6" fill="#c6e3a0"/><rect x="654" y="258" width="4" height="4" fill="#244f46"/><rect x="630" y="268" width="8" height="5" fill="#97b87c"/><rect x="655" y="268" width="8" height="5" fill="#97b87c"/></g>
+  <g class="hero"><rect x="410" y="194" width="17" height="30" fill="#6a4e43"/><rect x="416" y="201" width="15" height="18" fill="#bd835c"/><rect x="427" y="182" width="26" height="34" fill="#e4a86f"/><rect x="425" y="171" width="33" height="16" fill="#3b554c"/><rect x="432" y="160" width="24" height="14" fill="#3b554c"/><rect x="431" y="184" width="22" height="17" fill="#f3c895"/><rect x="447" y="190" width="5" height="5" fill="#223e3d"/><rect x="430" y="202" width="30" height="27" fill="#466f73"/><rect x="454" y="205" width="9" height="17" fill="#f3c895"/><rect x="428" y="228" width="14" height="20" fill="#34475a"/><rect x="446" y="228" width="14" height="20" fill="#34475a"/><rect x="425" y="246" width="18" height="8" fill="#403d3b"/><rect x="446" y="246" width="19" height="8" fill="#403d3b"/><rect x="417" y="205" width="11" height="5" fill="#e8bd7e"/></g>
+  <g class="firefly" fill="#fff3a8"><rect x="309" y="192" width="6" height="6"/><rect x="307" y="190" width="10" height="10" opacity=".22"/></g>
+  <g class="firefly two" fill="#fff3a8"><rect x="583" y="174" width="6" height="6"/><rect x="581" y="172" width="10" height="10" opacity=".22"/></g>
+  <g class="firefly three" fill="#fff3a8"><rect x="738" y="215" width="6" height="6"/><rect x="736" y="213" width="10" height="10" opacity=".22"/></g>
+  <rect x="219" y="22" width="522" height="83" fill="#244f46"/><rect x="225" y="28" width="510" height="71" fill="#f8f1d7"/><rect x="231" y="34" width="498" height="59" fill="#e9e5c7"/>
+  <text x="480" y="59" text-anchor="middle" fill="#244f46" font-family="monospace" font-weight="bold" font-size="23">WELCOME TO ZUNZUNN'S ROUTE</text>
+  <text x="480" y="83" text-anchor="middle" fill="#456d58" font-family="monospace" font-size="13">choose a project below to start exploring</text>
+  <g class="arrow" fill="#244f46"><path d="M476 111h8v8h8l-12 12-12-12h8Z"/></g>
+</svg>
