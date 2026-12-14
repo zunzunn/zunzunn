@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 112" role="img" aria-labelledby="title desc">
+<title id="title">relay quest card</title><desc id="desc">Share a live terminal with chat and command approvals.</desc>
+<style>
+*{shape-rendering:crispEdges}.sprite{animation:walk 2s steps(2,end) infinite alternate}.spark{animation:blink 1.5s steps(2,end) infinite}.bar{animation:fill 4s ease-in-out infinite alternate}.chev{animation:move 1s steps(2,end) infinite}
+@keyframes walk{to{transform:translateY(-5px)}}@keyframes blink{50%{opacity:.2}}@keyframes fill{from{transform:scaleX(.3)}to{transform:scaleX(1)}}@keyframes move{50%{transform:translateX(5px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="800" height="112" fill="#244f46"/><rect x="5" y="5" width="790" height="102" fill="#e9e5c7"/><rect x="11" y="11" width="778" height="90" fill="#f8f1d7"/>
+<rect x="22" y="22" width="76" height="68" fill="#356d56"/><rect x="27" y="27" width="66" height="58" fill="#d9ae8b"/>
+<g class="sprite"><rect x="48" y="42" width="23" height="20" fill="#244f46"/><rect x="53" y="35" width="13" height="9" fill="#244f46"/><rect x="51" y="62" width="7" height="11" fill="#244f46"/><rect x="63" y="62" width="7" height="11" fill="#244f46"/><rect x="65" y="48" width="3" height="3" fill="#f8f1d7"/></g>
+<text x="115" y="37" fill="#356d56" font-family="monospace" font-size="12" font-weight="bold">QUEST 04 / 04</text>
+<text x="115" y="63" fill="#244f46" font-family="monospace" font-size="24" font-weight="bold">relay</text>
+<text x="115" y="84" fill="#456d58" font-family="monospace" font-size="13">Share a live terminal with chat and command approvals.</text>
+<rect x="565" y="26" width="170" height="22" fill="#d7e4bd"/><text x="650" y="41" text-anchor="middle" fill="#244f46" font-family="monospace" font-size="11">GO  ·  COLLABORATION</text>
+<rect x="565" y="67" width="152" height="8" fill="#bdd6b1"/><rect class="bar" x="565" y="67" width="152" height="8" fill="#6fae7b" style="transform-origin:565px 71px"/>
+<g class="chev" fill="#244f46"><path d="M745 58h12v-8l14 12-14 12v-8h-12Z"/></g>
+<g class="spark" fill="#fff3a8"><rect x="37" y="32" width="5" height="5"/><rect x="77" y="69" width="4" height="4"/></g>
+</svg>

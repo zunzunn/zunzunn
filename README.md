@@ -10,16 +10,14 @@
 
 ## 🗺️ Quest log
 
-| Quest | What it does | Built with |
-| :--- | :--- | :--- |
-| [**RBXForge**](https://github.com/zunzunn/RBXForge) | An AI development environment that builds and edits live Roblox Studio projects. | Python, Luau |
-| [**RepoScout**](https://github.com/zunzunn/reposcout-) | Finds a local repository from its GitHub URL, even when the folder has a different name. | Python |
-| [**envlock**](https://github.com/zunzunn/envlock) | Shares and validates the environment variables a project needs without exposing their values. | Python |
-| [**relay**](https://github.com/zunzunn/relay) | Lets teammates watch a live terminal, chat, add markers, and request commands for approval. | Go |
+<a href="https://github.com/zunzunn/RBXForge"><img src="./assets/quest-rbxforge.svg" alt="RBXForge: AI development for live Roblox Studio projects. Python and Luau." width="100%" /></a>
+<a href="https://github.com/zunzunn/reposcout-"><img src="./assets/quest-reposcout.svg" alt="RepoScout: find a local repository from its GitHub URL. Python CLI." width="100%" /></a>
+<a href="https://github.com/zunzunn/envlock"><img src="./assets/quest-envlock.svg" alt="envlock: share environment variable schemas without exposing secrets. Python." width="100%" /></a>
+<a href="https://github.com/zunzunn/relay"><img src="./assets/quest-relay.svg" alt="relay: live terminal sharing, chat, and command approvals. Go." width="100%" /></a>
 
 ## 🎒 Inventory
 
-`Python` · `Go` · `Luau` · `Frontend` · `Full-stack` · `CLI tools` · `Developer experience`
+<p align="center"><img src="./assets/inventory.svg" alt="Animated pixel inventory: Python, Go, Luau, frontend, full-stack, CLI tools, and developer experience." width="100%" /></p>
 
 <p align="center"><a href="https://github.com/zunzunn?tab=repositories">Browse all repositories →</a></p>
 
